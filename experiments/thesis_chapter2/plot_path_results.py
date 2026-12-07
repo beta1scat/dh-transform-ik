@@ -27,7 +27,7 @@ def parse_args() -> argparse.Namespace:
         default=PROJECT_ROOT.parents[1]
         / "figures"
         / "chapter2"
-        / "2_6a_fig_offline_path.pdf",
+        / "2-6_fig_offline_path.pdf",
     )
     return parser.parse_args()
 
